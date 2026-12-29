@@ -1,0 +1,37 @@
+{
+  "name": "jev-feedback-ts",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:26-bookworm",
+
+  "postCreateCommand": "npm ci",
+
+  "secrets": {
+    "TYPESAFE_API_KEY": {
+      "description": "API key for Jev (TypeSafe AI)",
+      "documentationUrl": "https://docs.typesafe.ai"
+    }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "usernamehw.errorlens",
+        "mechatroner.rainbow-csv"
+      ],
+      "settings": {
+        "errorLens.enabledDiagnosticLevels": ["error"],
+        "errorLens.onSave": true,
+        "errorLens.messageBackgroundMode": "message",
+        "errorLens.gutterIconsEnabled": false,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeActionsOnSave": {
+          "source.fixAll.eslint": "explicit"
+        },
+        "typescript.tsdk": "node_modules/typescript/lib",
+        "files.eol": "\n"
+      }
+    }
+  }
+}
