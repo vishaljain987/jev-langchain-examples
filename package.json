@@ -9,6 +9,7 @@
   },
   "scripts": {
     "ex:claim-triage": "node src/examples/01-claim-triage.ts",
+    "ex:model-routing": "node src/examples/02-model-routing.ts",
     "typecheck": "tsc",
     "lint": "eslint .",
     "format": "prettier --write .",
