@@ -33,10 +33,11 @@ test -n "$OPENAI_API_KEY" && echo "Key is set" || echo "Key is missing"
 
 ## Examples
 
-| Example                                           | What it shows                                                                         | Run                        |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------- | -------------------------- |
-| [Claim triage](src/examples/01-claim-triage.ts)   | The same insurance claim triaged by an OpenAI model and by Jev, with latency for each | `npm run ex:claim-triage`  |
-| [Model routing](src/examples/02-model-routing.ts) | pick between fast and powerful model based on user query                              | `npm run ex:model-routing` |
+| Example                                             | What it shows                                                                         | Run                         |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------- |
+| [Claim triage](src/examples/01-claim-triage.ts)     | The same insurance claim triaged by an OpenAI model and by Jev, with latency for each | `npm run ex:claim-triage`   |
+| [Model routing](src/examples/02-model-routing.ts)   | pick between fast and powerful model based on user query                              | `npm run ex:model-routing`  |
+| [Tool guardrail](src/examples/03-tool-guardrail.ts) | blocks risky tool call                                                                | `npm run ex:tool-guardrail` |
 
 ## Checks
 

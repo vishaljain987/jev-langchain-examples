@@ -10,6 +10,7 @@
   "scripts": {
     "ex:claim-triage": "node src/examples/01-claim-triage.ts",
     "ex:model-routing": "node src/examples/02-model-routing.ts",
+    "ex:tool-guardrail": "node src/examples/03-tool-guardrail.ts",
     "typecheck": "tsc",
     "lint": "eslint .",
     "format": "prettier --write .",
