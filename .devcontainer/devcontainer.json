@@ -1,5 +1,5 @@
 {
-  "name": "jev-feedback-ts",
+  "name": "jev-langchain-examples",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:26-bookworm",
 
   "postCreateCommand": "npm ci",
@@ -21,17 +21,11 @@
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "usernamehw.errorlens",
-        "mechatroner.rainbow-csv",
         "GitHub.copilot",
         "GitHub.copilot-chat"
       ],
       "settings": {
-        "editor.inlineSuggest.enabled": true,
-        "github.copilot.enable": {
-          "*": true,
-          "typescript": true,
-          "javascript": true
-        },
+        "editor.inlineSuggest.enabled": false,
         "npm.scriptHover": true,
         "errorLens.enabledDiagnosticLevels": ["error"],
         "errorLens.onSave": true,
