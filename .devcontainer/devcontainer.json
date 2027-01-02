@@ -2,18 +2,11 @@
   "name": "jev-langchain-examples",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:26-bookworm",
 
-  "postCreateCommand": "npm ci",
-
-  "secrets": {
-    "TYPESAFE_API_KEY": {
-      "description": "API key for Jev (TypeSafe AI)",
-      "documentationUrl": "https://docs.typesafe.ai"
-    },
-    "OPENAI_API_KEY": {
-      "description": "API key for OpenAI",
-      "documentationUrl": "https://platform.openai.com"
-    }
+  "features": {
+    "ghcr.io/devcontainers/features/aws-cli:1": {}
   },
+
+  "postCreateCommand": "npm ci",
 
   "customizations": {
     "vscode": {
@@ -21,11 +14,11 @@
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "usernamehw.errorlens",
+        "vitest.explorer",
         "GitHub.copilot",
         "GitHub.copilot-chat"
       ],
       "settings": {
-        "editor.inlineSuggest.enabled": false,
         "npm.scriptHover": true,
         "errorLens.enabledDiagnosticLevels": ["error"],
         "errorLens.onSave": true,
